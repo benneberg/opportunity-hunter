@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-16T01:59:16.664Z",
+  "updatedAt": "2026-12-16T16:48:08.217Z",
   "stats": {
-    "total": 185,
-    "newlyAdded": 3,
-    "updated": 107,
+    "total": 186,
+    "newlyAdded": 1,
+    "updated": 110,
     "syncHealth": "healthy",
     "sources": [
       {
         "id": "remotive-ai",
         "name": "Remotive AI",
         "status": "ok",
-        "fetched": 11,
-        "kept": 8
+        "fetched": 12,
+        "kept": 9
       },
       {
         "id": "anthropic-greenhouse",
         "name": "Anthropic",
         "status": "ok",
-        "fetched": 721,
+        "fetched": 713,
         "kept": 25
       },
       {
@@ -38,14 +38,14 @@
         "id": "huggingface-blog",
         "name": "Hugging Face",
         "status": "ok",
-        "fetched": 939,
+        "fetched": 941,
         "kept": 15
       },
       {
         "id": "openai-news",
         "name": "OpenAI",
         "status": "ok",
-        "fetched": 1470,
+        "fetched": 1471,
         "kept": 15
       }
     ]
@@ -3672,6 +3672,56 @@
       "location": "Remote / Worldwide",
       "url": "https://weworkremotely.com/remote-jobs/go1-australia-finance-systems-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
       "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6874/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Australia <br /><strong>URL:</strong> <a href=\"https://www.go1.com\">https://www.go1.com</a> </p> <div><p><strong>Why Go1 exists:</strong></p> <p>Work keep",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-19",
+      "lastCheckedAt": "2026-12-16",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-16",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-3a5c840094b11c",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Lithic: Senior Software Engineer, Issuing",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7549/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote </p> <div class=\"content-intro\"><p>Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the ",
       "tags": [
         "weworkremotely-prog",
         "rss"
@@ -8355,7 +8405,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-14",
-      "lastCheckedAt": "2026-12-15",
+      "lastCheckedAt": "2026-12-16",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
