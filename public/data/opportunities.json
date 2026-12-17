@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T16:48:08.217Z",
+  "updatedAt": "2026-12-17T12:32:40.058Z",
   "stats": {
-    "total": 186,
-    "newlyAdded": 1,
-    "updated": 110,
+    "total": 188,
+    "newlyAdded": 2,
+    "updated": 109,
     "syncHealth": "healthy",
     "sources": [
       {
@@ -17,14 +17,14 @@
         "id": "anthropic-greenhouse",
         "name": "Anthropic",
         "status": "ok",
-        "fetched": 713,
+        "fetched": 718,
         "kept": 25
       },
       {
         "id": "scaleai-greenhouse",
         "name": "Scale AI",
         "status": "ok",
-        "fetched": 165,
+        "fetched": 161,
         "kept": 20
       },
       {
@@ -45,7 +45,7 @@
         "id": "openai-news",
         "name": "OpenAI",
         "status": "ok",
-        "fetched": 1471,
+        "fetched": 1473,
         "kept": 15
       }
     ]
@@ -203,7 +203,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -263,7 +263,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -324,7 +324,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -385,7 +385,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -446,7 +446,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -507,7 +507,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -568,7 +568,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-23",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -620,7 +620,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -933,7 +933,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -984,7 +984,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-30",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1035,7 +1035,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-22",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1086,7 +1086,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-08-21",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1188,7 +1188,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-28",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1239,7 +1239,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-01",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1290,7 +1290,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-06-30",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1698,7 +1698,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -1751,7 +1751,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -1803,7 +1803,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1852,7 +1852,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1901,7 +1901,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-09",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1999,7 +1999,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2048,7 +2048,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-18",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -2152,7 +2152,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-16",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -2210,7 +2210,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-05",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2259,7 +2259,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-07-07",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2308,7 +2308,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-06-30",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2504,7 +2504,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-17",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -2563,7 +2563,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-11",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2664,7 +2664,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-08",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2772,7 +2772,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-02",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2828,7 +2828,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-10-29",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2926,7 +2926,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-12",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -2975,7 +2975,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-02",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -3029,7 +3029,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-25",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -3079,7 +3079,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3179,7 +3179,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3229,7 +3229,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3279,7 +3279,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3329,7 +3329,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3379,7 +3379,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3429,7 +3429,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3479,7 +3479,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3529,7 +3529,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3579,7 +3579,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3629,7 +3629,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3679,7 +3679,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3729,13 +3729,63 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
         "sourceName": "We Work Remotely",
         "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
         "discoveredAt": "2026-12-16",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-f13ad85d981318",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Fin: Director, Solutions Engineering",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/fin-director-solutions-engineering?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<p> <strong>Headquarters:</strong> NYC, Remote; San Francisco, California </p> <div class=\"content-intro\"><p><a href=\"https://fin.ai/\">Fin</a>, now part of Salesforce, is on a mission to help businesses provide perfect customer experiences.</p> <p>Our AI Agent Fin is the highest-performing AI Customer Agent on the mark",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-19",
+      "lastCheckedAt": "2026-12-17",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-17",
         "verificationStatus": "unverified"
       },
       "score": 47,
@@ -5779,7 +5829,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-30",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -5829,7 +5879,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-03",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -5879,7 +5929,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -5929,7 +5979,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-22",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -5979,7 +6029,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-20",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6029,7 +6079,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-20",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6079,7 +6129,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6129,7 +6179,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-16",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6179,7 +6229,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-15",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6229,7 +6279,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-11",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6279,7 +6329,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-09",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -6431,7 +6481,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -6482,7 +6532,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -6747,7 +6797,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -6797,7 +6847,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -6897,7 +6947,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -6958,7 +7008,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7011,7 +7061,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -7061,7 +7111,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -7164,7 +7214,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7217,7 +7267,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7270,7 +7320,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7323,7 +7373,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7384,7 +7434,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7445,7 +7495,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7498,7 +7548,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7551,7 +7601,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7604,7 +7654,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7657,7 +7707,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7710,7 +7760,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7771,7 +7821,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7832,7 +7882,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7885,7 +7935,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7938,7 +7988,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -7999,7 +8049,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -8060,7 +8110,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -8126,7 +8176,7 @@
       "eligibilityNote": "A Sweden restriction was reported (unverified; check the source)",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -8187,7 +8237,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -8294,7 +8344,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-24",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -8349,7 +8399,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -8405,7 +8455,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-14",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -8515,7 +8565,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-11",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -8622,7 +8672,7 @@
       "eligibilityNote": "The pilot expects in-person work in the US (reported); you can still express interest",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -8672,7 +8722,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -8706,6 +8756,56 @@
       "rationale": "Signals: general AI · confirmed ineligible · Effort: medium"
     },
     {
+      "id": "opp-f7d3f3267789c6",
+      "dedupeKey": "url:https://job-boards.greenhouse.io/anthropic/jobs/5506181008",
+      "itemType": "opportunity",
+      "title": "Corporate Finance & Strategy, Applied Research",
+      "organization": "Anthropic",
+      "category": "Recruitment & Contracting",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008",
+      "summary": "",
+      "tags": [
+        "anthropic-greenhouse",
+        "json"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-12-17",
+      "lastCheckedAt": "2026-12-17",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "anthropic-greenhouse",
+        "sourceName": "Anthropic",
+        "sourceUrl": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+        "discoveredAt": "2026-12-17",
+        "verificationStatus": "unverified"
+      },
+      "score": 28,
+      "opportunityQuality": 22,
+      "eligibility": "confirmed_ineligible",
+      "eligibilityReason": "On-site US/non-EU location (San Francisco, CA) without a remote or Europe option",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 1,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "On-site US/non-EU location (San Francisco, CA) without a remote or Europe option",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Archive or monitor only if remote/EU eligibility opens later",
+      "rationale": "Signals: general AI · confirmed ineligible · Effort: medium"
+    },
+    {
       "id": "opp-86627c8e00d68f",
       "dedupeKey": "url:https://job-boards.greenhouse.io/anthropic/jobs/5511630008",
       "itemType": "opportunity",
@@ -8722,7 +8822,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-16",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -8772,7 +8872,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -8922,7 +9022,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -8972,7 +9072,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9072,7 +9172,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9122,7 +9222,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9172,7 +9272,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9222,7 +9322,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9272,7 +9372,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9322,7 +9422,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9372,7 +9472,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9422,7 +9522,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9472,7 +9572,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9522,7 +9622,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9572,7 +9672,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9622,7 +9722,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9672,7 +9772,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -9722,7 +9822,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-16",
+      "lastCheckedAt": "2026-12-17",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
