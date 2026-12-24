@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T13:15:15.771Z",
+  "updatedAt": "2026-12-24T13:25:23.262Z",
   "stats": {
-    "total": 270,
-    "newlyAdded": 16,
-    "updated": 91,
+    "total": 280,
+    "newlyAdded": 10,
+    "updated": 97,
     "syncHealth": "healthy",
     "sources": [
       {
@@ -17,14 +17,14 @@
         "id": "anthropic-greenhouse",
         "name": "Anthropic",
         "status": "ok",
-        "fetched": 737,
+        "fetched": 736,
         "kept": 25
       },
       {
         "id": "scaleai-greenhouse",
         "name": "Scale AI",
         "status": "ok",
-        "fetched": 151,
+        "fetched": 145,
         "kept": 20
       },
       {
@@ -45,7 +45,7 @@
         "id": "openai-news",
         "name": "OpenAI",
         "status": "ok",
-        "fetched": 1490,
+        "fetched": 1492,
         "kept": 15
       }
     ]
@@ -203,7 +203,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -263,7 +263,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -324,7 +324,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -385,7 +385,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -446,7 +446,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -507,7 +507,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -568,7 +568,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-23",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -620,7 +620,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -933,7 +933,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-17",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -984,7 +984,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1035,7 +1035,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-30",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1086,7 +1086,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-22",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1239,7 +1239,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-28",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1290,7 +1290,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-09-01",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1749,7 +1749,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -1802,7 +1802,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -1854,7 +1854,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1903,7 +1903,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -1952,7 +1952,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-09",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2050,7 +2050,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2203,7 +2203,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-16",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -2261,7 +2261,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-05",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "huggingface-blog",
@@ -2555,7 +2555,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-17",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -2614,7 +2614,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-11",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2715,7 +2715,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-08",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2823,7 +2823,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-02",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2879,7 +2879,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-10-29",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -2977,7 +2977,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-12",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -3130,7 +3130,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-25",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3180,7 +3180,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-25",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3230,7 +3230,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-25",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -3280,13 +3280,513 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-25",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
         "sourceName": "We Work Remotely",
         "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
         "discoveredAt": "2026-12-23",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-116ab371ba293d",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "American Society of Anesthesiologists®: Summer Intern - Quality (Health Policy / Economics) - Remote",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/american-society-of-anesthesiologists-summer-intern-quality-health-policy-economics-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7058/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Schaumburg, Illinois, United States <br /><strong>URL:</strong> <a href=\"http://www.asahq.org\">http://www.asahq.org</a> </p> <p><strong>Summer Intern – Qu",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-09f4f844a903a1",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Oddball: QA/Test Engineer",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7051/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> <br /><strong>URL:</strong> <a href=\"https://www.oddball.io\">https://www.oddball.io</a> </p> <p>Oddball believes that the best products are built when com",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-dac1ce2505119c",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?amp%3butm_medium=feed&amp%3butm_campaign=remote-back-end-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Wrike: Staff Software Engineer",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0018/8585/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Poland - Remote </p> <div class=\"content-intro\"><div>Wrike is the most powerful work management platform. Built for teams and organizations looking to col",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-3049118154438a",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer?amp%3butm_medium=feed&amp%3butm_campaign=remote-back-end-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Wrike: Staff Software Engineer",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-back-end-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0018/8585/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Lithuania - Remote </p> <div class=\"content-intro\"><div>Wrike is the most powerful work management platform. Built for teams and organizations looking to ",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-48dce1dd7fc8ba",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Datadog: Senior Sales Engineer - Majors (Central)",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/datadog-senior-sales-engineer-majors-central?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7075/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Illinois, USA, Remote; Texas, USA, Remote </p> <p>As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-34df49fd22c23e",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Airbnb: Senior Staff Machine Learning Engineer, Trust",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6904/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - USA </p> <div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has si",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-3dd342a1a887b9",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Airbnb: Senior Staff Machine Learning Engineer, Post Training",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-post-training?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6904/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - USA </p> <div class=\"content-intro\"><p><span>Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has si",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-ee1db8d90bb492",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Doximity: Sr. Statistician, Client Intelligence",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/doximity-sr-statistician-client-intelligence?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0083/8168/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> San Francisco, CA or Remote (U.S.) </p> <p>Doximity is the leading clinical AI company with the largest network of U.S. clinicians. Doximity’s AI-powered ",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-e799706d46cbce",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel?amp%3butm_medium=feed&amp%3butm_campaign=remote-front-end-programming-jobs",
+      "itemType": "opportunity",
+      "title": "OKX: Head of EEA Legal, Deputy General Counsel",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/okx-head-of-eea-legal-deputy-general-counsel?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-front-end-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7080/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote Roles - EMEA </p> <div> <div> <div class=\"ace-line ace-line old-record-id-doxuseysYUio6Qia64JLLAwE7dh\"> <div> <div class=\"ace-line ace-line old-rec",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
+        "verificationStatus": "unverified"
+      },
+      "score": 47,
+      "opportunityQuality": 43,
+      "eligibility": "likely_eligible",
+      "eligibilityReason": "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+      "deadlineUrgency": "open",
+      "applicationEffort": "medium",
+      "expectedValue": "medium",
+      "projectMatches": [],
+      "scoreBreakdown": {
+        "skills": 0,
+        "eligibility": 20,
+        "preference": 16,
+        "technical": 3,
+        "urgency": 8
+      },
+      "matchedSignals": [],
+      "missingChecks": [
+        "Listing location is open to Europe/worldwide (\"Remote / Worldwide\"); verify Sweden contracting terms",
+        "Compensation or credit value unspecified",
+        "No explicit deadline recorded"
+      ],
+      "nextAction": "Review listing requirements and verify eligibility",
+      "rationale": "Signals: general AI · likely eligible · Effort: medium"
+    },
+    {
+      "id": "opp-01f8cedaf86840",
+      "dedupeKey": "url:https://weworkremotely.com/remote-jobs/clover-health-engineering-manager?amp%3butm_medium=feed&amp%3butm_campaign=remote-full-stack-programming-jobs",
+      "itemType": "opportunity",
+      "title": "Clover Health: Engineering Manager",
+      "organization": "We Work Remotely",
+      "category": "Recruitment & Contracting",
+      "location": "Remote / Worldwide",
+      "url": "https://weworkremotely.com/remote-jobs/clover-health-engineering-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs",
+      "summary": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/6962/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" /> <p> <strong>Headquarters:</strong> Remote - USA </p> <p>At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart A",
+      "tags": [
+        "weworkremotely-prog",
+        "rss"
+      ],
+      "externalStatus": "open",
+      "workflowStatus": "new",
+      "discoveredAt": "2026-11-25",
+      "lastCheckedAt": "2026-12-24",
+      "source": "feed",
+      "provenance": {
+        "sourceId": "weworkremotely-prog",
+        "sourceName": "We Work Remotely",
+        "sourceUrl": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+        "discoveredAt": "2026-12-24",
         "verificationStatus": "unverified"
       },
       "score": 47,
@@ -3430,7 +3930,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-24",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "weworkremotely-prog",
@@ -9580,7 +10080,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-30",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9630,7 +10130,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-22",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9680,7 +10180,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-21",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9730,7 +10230,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-18",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9780,7 +10280,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-03",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9830,7 +10330,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9880,7 +10380,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-22",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9930,7 +10430,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-20",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -9980,7 +10480,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-20",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -10030,7 +10530,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-19",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -10080,7 +10580,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-16",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -10130,7 +10630,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-15",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "openai-news",
@@ -10382,7 +10882,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -10433,7 +10933,7 @@
       "externalStatus": "unknown",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -10698,7 +11198,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -10748,7 +11248,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -10900,7 +11400,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-18",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -10961,7 +11461,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-18",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11022,7 +11522,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11083,7 +11583,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11136,7 +11636,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -11186,7 +11686,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -11289,7 +11789,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11342,7 +11842,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11395,7 +11895,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11448,7 +11948,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11509,7 +12009,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11570,7 +12070,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11623,7 +12123,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11676,7 +12176,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11782,7 +12282,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11835,7 +12335,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -11896,7 +12396,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -12010,7 +12510,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -12063,7 +12563,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -12124,7 +12624,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -12185,7 +12685,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "scaleai-greenhouse",
@@ -12251,7 +12751,7 @@
       "eligibilityNote": "A Sweden restriction was reported (unverified; check the source)",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -12364,7 +12864,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-02",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -12423,7 +12923,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-17",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -12475,7 +12975,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-24",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -12586,7 +13086,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-14",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -12696,7 +13196,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-11",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "remotive-ai",
@@ -12803,7 +13303,7 @@
       "eligibilityNote": "The pilot expects in-person work in the US (reported); you can still express interest",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "curated-leads",
@@ -12853,7 +13353,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -12903,7 +13403,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-17",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -12953,7 +13453,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-16",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13003,7 +13503,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-12-10",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13153,7 +13653,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13203,7 +13703,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13303,7 +13803,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13353,7 +13853,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13403,7 +13903,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13453,7 +13953,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13503,7 +14003,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13553,7 +14053,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13603,7 +14103,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13653,7 +14153,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13703,7 +14203,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13803,7 +14303,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13853,7 +14353,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13903,7 +14403,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -13953,7 +14453,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
@@ -14003,7 +14503,7 @@
       "externalStatus": "open",
       "workflowStatus": "new",
       "discoveredAt": "2026-11-26",
-      "lastCheckedAt": "2026-12-23",
+      "lastCheckedAt": "2026-12-24",
       "source": "feed",
       "provenance": {
         "sourceId": "anthropic-greenhouse",
