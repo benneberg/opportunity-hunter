@@ -49,6 +49,13 @@ class AppErrorBoundary extends React.Component<
 
 if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => {
+    if (!import.meta.env.PROD) {
+      navigator.serviceWorker
+        .getRegistrations()
+        .then((regs) => Promise.all(regs.map((r) => r.unregister())))
+        .catch(() => {});
+      return;
+    }
     try {
       registerSW({
         immediate: false,
@@ -67,9 +74,14 @@ if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
 
 const rootElement = document.getElementById('root');
 if (rootElement) {
-  createRoot(rootElement).render(
-    <AppErrorBoundary>
-      <App />
-    </AppErrorBoundary>
-  );
+  try {
+    createRoot(rootElement).render(
+      <AppErrorBoundary>
+        <App />
+      </AppErrorBoundary>
+    );
+  } catch (err) {
+    const message = err instanceof Error ? err.message : 'Unexpected startup error.';
+    rootElement.textContent = `Opportunity Hunter failed to start: ${message}`;
+  }
 }

@@ -75,7 +75,7 @@ export function hasSignalMatch(haystackLower, term) {
   const clean = String(term || '').trim().toLowerCase();
   if (!clean) return false;
   if (clean.includes(' ') || clean.includes('-')) {
-    const pattern = new RegExp(`(?<![a-z0-9])${escapeRegex(clean)}(?![a-z0-9])`, 'i');
+    const pattern = new RegExp(`(?:^|[^a-z0-9])${escapeRegex(clean)}(?=$|[^a-z0-9])`, 'i');
     return pattern.test(haystackLower);
   }
   const pattern = new RegExp(`\\b${escapeRegex(clean)}\\b`, 'i');

@@ -126,19 +126,44 @@ export function rescoreAllOpportunities(
   opportunities: Opportunity[],
   profile: DeveloperProfile
 ): Opportunity[] {
-  return opportunities.map((opp) => {
-    const effectiveExternal = inferExternalStatus(opp.externalStatus, opp.deadline);
-    const assessment = scoreOpportunity(
-      { ...opp, externalStatus: effectiveExternal },
-      profile
-    );
-    return {
-      ...opp,
-      externalStatus: effectiveExternal,
-      provenance: inferDefaultProvenance(opp),
-      ...assessment,
-    };
-  });
+  const fallbackDate = new Date().toISOString().slice(0, 10);
+  return (Array.isArray(opportunities) ? opportunities : [])
+    .filter((opp): opp is Opportunity => Boolean(opp && typeof opp === 'object'))
+    .map((opp) => {
+      const normalized: Opportunity = {
+        ...opp,
+        title: typeof opp.title === 'string' && opp.title ? opp.title : 'Untitled Opportunity',
+        organization:
+          typeof opp.organization === 'string' && opp.organization
+            ? opp.organization
+            : 'Unknown Organization',
+        category: normalizeCategory(opp.category),
+        location:
+          typeof opp.location === 'string' && opp.location
+            ? opp.location
+            : 'Location unspecified',
+        url: typeof opp.url === 'string' ? opp.url : '',
+        summary: typeof opp.summary === 'string' ? opp.summary : '',
+        tags: Array.isArray(opp.tags) ? opp.tags : [],
+        workflowStatus: normalizeWorkflowStatus(opp.workflowStatus),
+        discoveredAt:
+          typeof opp.discoveredAt === 'string' && opp.discoveredAt
+            ? opp.discoveredAt
+            : fallbackDate,
+        itemType: opp.itemType === 'announcement' ? 'announcement' : 'opportunity',
+      };
+      const effectiveExternal = inferExternalStatus(normalized.externalStatus, normalized.deadline);
+      const assessment = scoreOpportunity(
+        { ...normalized, externalStatus: effectiveExternal },
+        profile
+      );
+      return {
+        ...normalized,
+        externalStatus: effectiveExternal,
+        provenance: inferDefaultProvenance(normalized),
+        ...assessment,
+      };
+    });
 }
 
 function normalizeCategory(raw: unknown): OpportunityCategory {

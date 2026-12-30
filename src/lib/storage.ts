@@ -140,8 +140,38 @@ async function writeToIDB(state: AppState): Promise<void> {
   });
 }
 
+function normalizeProfile(raw?: Partial<AppState['profile']>): AppState['profile'] {
+  const p = raw && typeof raw === 'object' ? raw : {};
+  return {
+    ...INITIAL_PROFILE,
+    ...p,
+    primaryLocation:
+      typeof p.primaryLocation === 'string' && p.primaryLocation.trim()
+        ? p.primaryLocation
+        : INITIAL_PROFILE.primaryLocation,
+    skills: Array.isArray(p.skills) ? p.skills : INITIAL_PROFILE.skills,
+    preferredLocations: Array.isArray(p.preferredLocations)
+      ? p.preferredLocations
+      : INITIAL_PROFILE.preferredLocations,
+    blockedLocations: Array.isArray(p.blockedLocations)
+      ? p.blockedLocations
+      : INITIAL_PROFILE.blockedLocations,
+    preferredCategories: Array.isArray(p.preferredCategories)
+      ? p.preferredCategories
+      : INITIAL_PROFILE.preferredCategories,
+    flagshipProjects: Array.isArray(p.flagshipProjects)
+      ? p.flagshipProjects
+      : INITIAL_PROFILE.flagshipProjects,
+    weights: {
+      ...INITIAL_PROFILE.weights,
+      ...(p.weights && typeof p.weights === 'object' ? p.weights : {}),
+    },
+  };
+}
+
 function hydrateState(parsed: Partial<AppState>): AppState {
-  const profile = parsed.profile || INITIAL_PROFILE;
+  const profile = normalizeProfile(parsed.profile);
+  const storedResources = parseResources(parsed.resources, 'preserved');
   return {
     opportunities: rescoreAllOpportunities(parsed.opportunities || [], profile),
     profile,
@@ -150,6 +180,7 @@ function hydrateState(parsed: Partial<AppState>): AppState {
     syncStatus: parsed.syncStatus,
     syncError: parsed.syncError || null,
     theme: parsed.theme === 'dark' ? 'dark' : 'light',
+    resources: storedResources.length > 0 ? storedResources : undefined,
   };
 }
 
@@ -179,7 +210,7 @@ function demoteFeedVerification(state: AppState): AppState {
   };
 }
 
-function parseResources(raw: unknown): ResourceLink[] {
+function parseResources(raw: unknown, mode: 'feed' | 'preserved' = 'feed'): ResourceLink[] {
   if (!Array.isArray(raw)) return [];
   const out: ResourceLink[] = [];
   for (const r of raw) {
@@ -188,21 +219,27 @@ function parseResources(raw: unknown): ResourceLink[] {
     const url = typeof e.url === 'string' && /^https?:\/\//i.test(e.url) ? e.url.slice(0, 300) : '';
     const name = typeof e.name === 'string' ? e.name.slice(0, 100).trim() : '';
     if (!url || !name) continue;
+    const source: 'feed' | 'user' =
+      mode === 'preserved' && e.source === 'user' ? 'user' : 'feed';
     out.push({
       id: typeof e.id === 'string' && e.id ? e.id.slice(0, 80) : `res-${out.length}`,
       name,
       url,
       type: typeof e.type === 'string' ? e.type.slice(0, 30) : 'other',
       note: typeof e.note === 'string' ? e.note.slice(0, 200) : undefined,
-      source: 'feed',
+      source,
     });
   }
   return out;
 }
 
 export function loadInitialSyncState(): AppState {
-  const s = readFromLocalStorage();
-  return s ? demoteFeedVerification(s) : getDefaultState();
+  try {
+    const s = readFromLocalStorage();
+    return s ? demoteFeedVerification(s) : getDefaultState();
+  } catch {
+    return getDefaultState();
+  }
 }
 
 export async function loadAppState(): Promise<AppState> {
